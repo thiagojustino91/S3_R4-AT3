@@ -6,7 +6,7 @@ app.get(`/calculadora`, (req, res) => {
     try {
         const { numUm, numDois, operacao } = req.query
 
-
+            
 
     } catch (error) {
 
